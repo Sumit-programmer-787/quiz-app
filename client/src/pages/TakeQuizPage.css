@@ -1,0 +1,99 @@
+.take-quiz__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-5);
+  margin-bottom: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.take-quiz__progress {
+  color: var(--color-ink-soft);
+  margin-top: var(--space-2);
+}
+
+.take-quiz__jumplist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+  position: sticky;
+  top: 70px;
+  background-color: var(--color-paper);
+  padding: var(--space-2) 0;
+  z-index: 10;
+}
+
+.take-quiz__jumpdot {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-line-strong);
+  background-color: var(--color-paper-raised);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--color-ink-soft);
+  cursor: pointer;
+}
+
+.take-quiz__jumpdot.is-answered {
+  background-color: var(--color-signal-soft);
+  border-color: var(--color-signal);
+  color: var(--color-signal-ink);
+}
+
+.take-quiz__questions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.question-card {
+  padding: var(--space-5);
+  border: 1px solid var(--color-line);
+}
+
+.question-card__prompt {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--color-ink);
+  padding: 0;
+  margin-bottom: var(--space-4);
+}
+
+.question-card__index {
+  color: var(--color-ink-faint);
+  flex-shrink: 0;
+}
+
+.question-card__choices {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.choice-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.choice-option:hover {
+  border-color: var(--color-line-strong);
+  background-color: var(--color-paper);
+}
+
+.choice-option input {
+  accent-color: var(--color-signal);
+  width: 16px;
+  height: 16px;
+}

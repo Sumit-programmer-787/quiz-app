@@ -1,0 +1,67 @@
+.results-page {
+  display: flex;
+  justify-content: center;
+}
+
+.results-summary {
+  max-width: 480px;
+  width: 100%;
+  padding: var(--space-7) var(--space-6);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.results-summary__label {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-ink-faint);
+}
+
+.results-summary__percentage {
+  font-size: 3.5rem;
+  color: var(--color-signal);
+  line-height: 1;
+}
+
+.results-summary__fraction {
+  color: var(--color-ink-soft);
+}
+
+.results-summary__feedback {
+  margin-top: var(--space-2);
+  font-weight: 500;
+}
+
+.results-summary__details {
+  display: flex;
+  gap: var(--space-7);
+  margin: var(--space-5) 0 0;
+  width: 100%;
+  justify-content: center;
+}
+
+.results-summary__details dt {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-ink-faint);
+  margin-bottom: var(--space-1);
+}
+
+.results-summary__details dd {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.results-summary__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: center;
+  margin-top: var(--space-6);
+  width: 100%;
+}

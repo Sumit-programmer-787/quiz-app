@@ -1,0 +1,30 @@
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+  background-color: var(--color-paper);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  padding: var(--space-7) var(--space-6);
+}
+
+.auth-card h1 {
+  margin-bottom: var(--space-2);
+}
+
+.auth-subtitle {
+  color: var(--color-ink-soft);
+  margin-bottom: var(--space-5);
+}
+
+.auth-footer {
+  margin-top: var(--space-5);
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--color-ink-soft);
+}
